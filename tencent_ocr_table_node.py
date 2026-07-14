@@ -1,9 +1,9 @@
 """
-ComfyUI custom nodes: Tencent Cloud OCR Table Recognition V3
+ComfyUI custom nodes: Tencent Cloud OCR Table Recognition
 
 Provides two nodes:
-  1. TencentOCRTableNode  - recognizes tables from an image and outputs Excel bytes
-  2. SaveExcelNode        - saves Excel bytes to disk with auto-incrementing filename
+  1. TencentOCRTableNode - recognizes tables from an image and outputs Excel bytes
+  2. SaveExcelNode       - saves Excel bytes to disk with auto-incrementing filename
 """
 
 import os
